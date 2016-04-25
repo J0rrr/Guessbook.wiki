@@ -31,16 +31,16 @@ An obvious source of data for this app is Facebook. The mutual friends of the tw
 ### Programming process
 Finally, a description of the most logical programming process will be given here. The app can be decomposed into small parts, which can be implemented and tested one by one. These parts, in the most logical implementation order, are listed below, starting with the minimal requirements for the app:
 
-•	The logon screen activity 
-•	The code handling the retrieval of Facebook’s data
-•	The opponent selection activity
-•	The game’s main menu activity
-•	An activity where the ‘pool of characters’ can be viewed and possibly altered
-•	An activity where the player(s) can pick who they are in-game (their character)
-•	The gameplay activity for a game on one device
-•	An activity to show in-between turns for gameplay on one device
-•	The gameplay activity for a game on two devices
-•	An activity that is shown after a game is finished
+* The logon screen activity 
+* The code handling the retrieval of Facebook’s data
+* The opponent selection activity
+* The game’s main menu activity
+* An activity where the ‘pool of characters’ can be viewed and possibly altered
+* An activity where the player(s) can pick who they are in-game (their character)
+* The gameplay activity for a game on one device
+* An activity to show in-between turns for gameplay on one device
+* The gameplay activity for a game on two devices
+* An activity that is shown after a game is finished
 
 
 When this is fully implemented and working correctly, the following parts could be implemented:
