@@ -45,6 +45,7 @@ Finally, a description of the most logical programming process will be given her
 
 When this is fully implemented and working correctly, the following parts could be implemented:
 
+* An alternate version of the one-device-gameplay where the device isn't switched every turn
 * A way of connecting two devices, so both players don't have to play on one device
 * A leaderboard, showing statistics about finished matches
 
