@@ -11,13 +11,13 @@ In the app, the main idea of this game will be present. A few things will be sig
 ### What will the app look like?
 The first screen you’ll be prompted with will be a log on screen (see figure 1), as you’ll need to log onto your Facebook account to get to a list of your friends. A screen will pop up where you're asked to select the opponent you're playing against. Then, you’ll see a menu where from you can start the game, read the rules and some info, change the opponent, change the character pool and where there’s room for any future expansion. 
  
-![](https://github.com/J0rrr/Friendly_guess_who/blob/master/images/examples.png)
+![](https://github.com/J0rrr/Guessbook/blob/master/doc/threefold%20examples.png)
 
 Upon pressing the ‘start game’ button, a selection has to be made between playing on one or two devices (if this hasn’t been done already in the menu).  Playing on two devices will mean that the other player also has opened the app, logged on and selected the ‘two devices’ option. Both players will have to select the opponent they are playing against (so the pool of mutual friends can be loaded, of which 24 will be selected to play with). If the two players don’t have enough mutual friends, an option will appear to supplement the pool of mutual friends with celebrities and/or famous fictional characters. From this pool of characters the players have to select the character they want to be in-game (see figure 2). When they have selected one, a confirmation dialog-box will open, to make sure they have actually selected the character they want to be (see figure 3). Once the character is confirmed, the game begins. 
 
 The game will be played in a conventional manner, where the two players take turns asking each other questions, and the first one to guess the right person wins (guessing a wrong person will let you lose automatically). For an example of what the gameplay will look like, see figure 4. Every turn, the player can select people to be crossed off the list and then press ‘next turn’ to actually remove them from the screen (this way the amount of turns can be counted, a sound will be played upon pressing the next turn button to prevent cheating). Note that, although connectivity between the devices will make the app more intuitive/interactive, it is not necessary for the core working of the game. As such, being able to connect the devices is something that will be looked into, but it’s not on the high-priority list.
 
-![](https://github.com/J0rrr/Friendly_guess_who/blob/master/images/gameplay%20example%202.png)
+![](https://github.com/J0rrr/Guessbook/blob/master/doc/gameplay%20example.png)
 
 Figure 4, example of gameplay
  
@@ -51,6 +51,6 @@ When this is fully implemented and working correctly, the following parts could 
 
 Below (figure 5) is a sketch of the activities necessary for the app, and their relations to each other.
 
-![](https://github.com/J0rrr/Friendly_guess_who/blob/master/images/IMG_20150216_220136.jpg)
+![](https://github.com/J0rrr/Guessbook/blob/master/doc/design%20drawing.jpg)
 
 Figure 5, sketch of activities
