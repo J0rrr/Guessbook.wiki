@@ -1,7 +1,7 @@
 # Proposal document
 ## Jordi van Ditmar	student number: 10875875
 
-In this document, a proposal for an android app is done. The app, as of yet called ‘Guessbook’ is in essence a digitization of the classic game ‘guess who?’, but will be played with mutual Facebook friends instead of made up people. The game will (initially) be played on one device. The app will basically be a representation of the classic game’s playing board. For the app Facebook’s API has to be used, next to that no external sources are necessary.
+In this document, a proposal for an android app is done. The app, as of yet called ‘Guessbook’ is in essence a digitization of the classic game ‘guess who?’, but will be played with mutual Facebook friends instead of made up people.  The app will basically be a representation of the classic game’s playing board and as such, no communication between devices or a server will be necessary. For the app Facebook’s API has to be used, next to that no external sources are required.
 
 ### Introduction
 In the game ‘guess who?’ two players pick a card from a set of cards with fictional cartoon people on them (usually choice out of 24 cards). They then take turns, asking ‘yes or no’ questions to each other (e.g. “does your person wear glasses?”). With the answers to these questions a player can usually cross some characters of the list. Goal of the game is to be the first one to determine which card the opponent has selected.
